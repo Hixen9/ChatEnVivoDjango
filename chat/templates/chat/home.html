@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+
+    <h2>Bienvenidos a CHATEANDO!!!</h2>
+    <h4>Elige una de nuestras areas</h4>
+    {% if message_error %}
+      <div class="alert alert-danger" role="alert">
+            {{message_error}}
+      </div>
+    {% endif %}
+    {% for room in rooms %}
+    <a class="btn btn-success"href="{% url 'room' room.id %}">{{room.name}}</a>
+    {% endfor %}
+
+{% endblock %}
