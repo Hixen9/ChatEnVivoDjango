@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-65vo(%n%%ohygn2+w^fv6=0vfg8kf1^a___)o2+z6$&7#tps$l
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["127.0.0.1"]
 
 
 # Application definition
@@ -76,7 +76,7 @@ CHANNEL_LAYERS = {
     "default": {
         "BACKEND": "channels_redis.core.RedisChannelLayer",
         "CONFIG": {
-            "hosts": [("localhost", 6379)],
+            "hosts": ["redis://:secreto@127.0.0.1:6379"],
         },
     },
 }
