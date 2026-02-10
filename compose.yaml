@@ -19,7 +19,7 @@ services:
     environment:
       - REDIS_HOST=redis
       - REDIS_PORT=6379
-      - REDIS_PASSWORD=secreto
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
     restart: always
 
 volumes:
